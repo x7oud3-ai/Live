@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بث مباشر: طريقة رفع التطبيقات على Tech Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.5rem;
+        }
+
+        .live-pulse {
+            position: relative;
+            display: inline-block;
+        }
+
+        .live-pulse::before {
+            content: '';
+            position: absolute;
+            right: -20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 12px;
+            height: 12px;
+            background-color: #ef4444;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: translateY(-50%) scale(1); opacity: 1; }
+            100% { transform: translateY(-50%) scale(2.5); opacity: 0; }
+        }
+
+        .tech-gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .timer-unit {
+            min-width: 70px;
+        }
+
+        .urgent-blink {
+            animation: blinker 1s linear infinite;
+            color: #fbbf24;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Header Section -->
+    <div class="text-center mb-10">
+        <div class="inline-block px-6 py-2 mb-6 rounded-full bg-red-500/10 border border-red-500/50 text-red-500 font-bold text-sm tracking-widest live-pulse">
+            بث مباشر بعد قليل LIVE
+        </div>
+        <h1 class="text-4xl md:text-6xl font-black mb-4">
+            طريقة رفع التطبيقات على <span class="tech-gradient-text">TECH STORE</span>
+        </h1>
+        <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto">
+            استعدوا! سنتعلم معاً كيفية رفع تطبيقاتكم باحترافية.
+        </p>
+    </div>
+
+    <!-- Countdown Timer -->
+    <div class="glass-card p-6 md:p-8 mb-10 w-full max-w-2xl shadow-2xl relative overflow-hidden">
+        <div id="status-msg" class="text-center text-xl mb-6 font-bold text-slate-300">متبقي على انطلاق البث:</div>
+        <div id="countdown" class="flex justify-center gap-4 md:gap-8 text-center">
+            <div class="timer-unit">
+                <span id="hours" class="block text-4xl md:text-6xl font-black text-white">00</span>
+                <span class="text-xs uppercase text-slate-500">ساعة</span>
+            </div>
+            <div class="text-4xl md:text-6xl font-black text-slate-700">:</div>
+            <div class="timer-unit">
+                <span id="minutes" class="block text-4xl md:text-6xl font-black text-white">20</span>
+                <span class="text-xs uppercase text-slate-500">دقيقة</span>
+            </div>
+            <div class="text-4xl md:text-6xl font-black text-slate-700">:</div>
+            <div class="timer-unit">
+                <span id="seconds" class="block text-4xl md:text-6xl font-black text-white">00</span>
+                <span class="text-xs uppercase text-slate-500">ثانية</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Instructions Section -->
+    <div class="glass-card p-6 md:p-8 w-full max-w-2xl border-t-4 border-t-sky-500">
+        <h3 class="text-2xl font-bold mb-6 flex items-center gap-2">
+            <span>📩</span> اطلب رابط البث الآن:
+        </h3>
+        
+        <ol class="space-y-4 text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="bg-sky-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0 mt-1">1</span>
+                <div>
+                    توجه إلى: 
+                    <a href="https://tqnyatstore.vercel.app/contact" target="_blank" class="text-sky-400 hover:text-sky-300 underline font-bold break-all">
+                        tqnyatstore.vercel.app/contact
+                    </a>
+                </div>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="bg-sky-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0 mt-1">2</span>
+                <span>أدخل اسمك، هاتفك، وبريدك.</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="bg-sky-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0 mt-1">3</span>
+                <span>الموضوع: <span class="bg-white/10 px-2 py-0.5 rounded text-white font-bold">"بث"</span></span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="bg-sky-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0 mt-1">4</span>
+                <span>الرسالة: <span class="bg-white/10 px-2 py-0.5 rounded text-white font-bold">"رابط البث"</span></span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="bg-sky-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0 mt-1">5</span>
+                <span>سيصلك الرابط فوراً عبر واتساب أو البريد 📧</span>
+            </li>
+        </ol>
+
+        <div class="mt-8 pt-6 border-t border-white/10 text-center">
+            <p class="text-slate-500 text-sm">#فريق_TECH | جودة .. احترافية .. دعم</p>
+        </div>
+    </div>
+
+    <script>
+        function updateCountdown() {
+            const now = new Date();
+            let targetDate = new Date();
+            // ضبط الموعد اليوم الساعة 12:30 صباحاً (EET)
+            targetDate.setHours(0, 30, 0, 0);
+
+            // إذا كنا قد تجاوزنا 12:30 ص، ننتقل لليوم التالي (لأغراض العرض المستقبلي)
+            if (now > targetDate) {
+                targetDate.setDate(targetDate.getDate() + 1);
+            }
+
+            const diff = targetDate - now;
+
+            if (diff <= 0) {
+                document.getElementById('status-msg').innerHTML = "🔴 البث بدأ الآن!";
+                document.getElementById('hours').innerText = "00";
+                document.getElementById('minutes').innerText = "00";
+                document.getElementById('seconds').innerText = "00";
+                return;
+            }
+
+            const h = Math.floor(diff / (1000 * 60 * 60));
+            const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('hours').innerText = h.toString().padStart(2, '0');
+            document.getElementById('minutes').innerText = m.toString().padStart(2, '0');
+            document.getElementById('seconds').innerText = s.toString().padStart(2, '0');
+
+            // إضافة تأثير تنبيه إذا بقي أقل من 5 دقائق
+            if (diff < 300000) {
+                document.getElementById('countdown').classList.add('urgent-blink');
+            }
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+</html>
+
